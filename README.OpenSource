@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "Vulkan Deps",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE",
+        "Version Number": "327bc9dec2a42806ad78c284829363657bb728dc",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/vulkan-deps@327bc9dec2a42806ad78c284829363657bb728dc",
+        "Description": "第三方软件vulkan-deps，Vulkan依赖项元仓库"
+    }
+]
